@@ -2513,98 +2513,66 @@
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-left-in')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-left-in'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-li'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-li">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-left-out')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-left-out'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-lo'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-lo">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-right-in')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-right-in'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-ri'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-ri">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-right-out')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-right-out'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-ro'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-ro">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-top-in')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-top-in'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-ti'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-ti">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-top-out')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-top-out'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-to'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-to">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-bottom-in')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-bottom-in'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-bi'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-bi">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:when test="contains(@custom, 'curly-bracket-bottom-out')">
             <cell facs="iiif:{replace($imgurl, 'https://iiif.saw-leipzig.de/iiif/3/', '')}/{$ulx},{$uly},{$w},{$h}" n="{@col}">
-            <xsl:apply-templates select="@rowSpan | @colSpan"/>
-            <xsl:attribute name="role">
-               <xsl:value-of select="'curly-bracket-bottom-out'"/>
-            </xsl:attribute>
-            <xsl:attribute name="rend">
-               <xsl:value-of select="'cbr-bo'"/>
-            </xsl:attribute>
-            <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               <xsl:apply-templates select="@rowSpan | @colSpan"/>
+               <p style="curly-bracket" rend="cbr-bo">
+                  <xsl:apply-templates select="p:TextLine[not(contains(@custom, 'xmlid:ta'))]"/>
+               </p>
             </cell>
          </xsl:when>
          <xsl:otherwise>
