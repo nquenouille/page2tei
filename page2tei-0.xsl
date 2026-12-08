@@ -1557,11 +1557,17 @@
          </xsl:when>
          <xsl:when test="'additions_corrections' = $regionType and not($ab)">
             <milestone unit="section" facs="#facs_{$numCurr}_{@id}" />
-            <ab type='add-tags'>
-               <xsl:apply-templates select="p:TextLine"/>
+            <div type='add-tags'>
+            <xsl:text>
+            </xsl:text>
+               <p>
+                  <xsl:apply-templates select="p:TextLine"/>
+               <xsl:text>
+            </xsl:text>
+               </p>
             <xsl:text>
          </xsl:text>
-            </ab>
+            </div>
          </xsl:when>
          <xsl:when test="'page-number' = $regionType and not($ab)">
             <fw type="page-number" facs="#facs_{$numCurr}_{@id}">

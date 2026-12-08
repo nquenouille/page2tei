@@ -88,11 +88,15 @@
 
    <xsl:template match="text()[not(normalize-space(.)) and following-sibling::tei:add]" mode="postprocessing-add-tags"/>
 
+   <xsl:template match="tei:p[.//tei:add[@xml:id = //tei:div[@type='add-tags']//tei:add/@xml:id]]" mode="postprocessing"/>
+
    <xsl:template match="tei:p | tei:ab[contains(@type, 'margin_top')] | tei:ab[contains(@type, 'margin_bottom')]" mode="postprocessing">
       <xsl:variable name="hasAbWithRend" as="xs:boolean"
                select="exists(//tei:ab[@rend])"/>
+      <xsl:variable name="hasAbTypeAddTags" as="xs:boolean"
+               select="exists(//tei:div[@type='add-tags'])"/>
       <xsl:choose>
-         <xsl:when test="$hasAbWithRend and not(parent::tei:ab[@rend])">
+         <xsl:when test="($hasAbWithRend and not(parent::tei:ab[@rend])) or $hasAbTypeAddTags">
             <div n="2">
                <xsl:text>
             </xsl:text>
