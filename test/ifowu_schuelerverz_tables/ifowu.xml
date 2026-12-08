@@ -1462,9 +1462,9 @@
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/109,826,68,68" n="N001"/>4.</cell>
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/192,805,951,76" n="1" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/209,827,936,53" n="N001"/>Samuel Gottfrid Roth. Greüssensis</cell>
-            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1097,805,409,223" n="2" rows="3" cols="2" role="curly-bracket-left-in" rend="cbr-li">
+            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1097,805,409,223" n="2" rows="3" cols="2"><p style="curly-bracket" rend="cbr-li">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1139,830,320,74" n="N001"/>introducti d.
-               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1109,902,353,79" n="N002"/>30 Iunij 1696.</cell>
+               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1109,902,353,79" n="N002"/>30 Iunij 1696.</p></cell>
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1506,805,231,76" n="4" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00118.tif/1536,828,87,82" n="N001"/>19.</cell></row>
             <row n="5">
@@ -1730,8 +1730,8 @@
             <row n="0">
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/177,1385,690,81" n="0" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/251,1348,612,136" n="N001"/>Io. Ditericus Lorentz.</cell>
-            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/867,1385,412,305" n="1" rows="4" role="curly-bracket-left-in" rend="cbr-li">
-               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/877,1476,362,143" n="N001"/>valedixerunt.</cell></row>
+            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/867,1385,412,305" n="1" rows="4"><p style="curly-bracket" rend="cbr-li">
+               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/877,1476,362,143" n="N001"/>valedixerunt.</p></cell></row>
             <row n="1">
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/177,1462,690,120" n="0" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/240,1448,456,107" n="N001"/>Jo. Jacob. Bach.</cell></row>
@@ -1752,8 +1752,8 @@
             <row n="0">
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/205,1907,754,87" n="0" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/255,1872,629,141" n="N001"/>Melch. Immanuel Qvehl</cell>
-            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/959,1907,820,417" n="1" rows="5" role="curly-bracket-left-in" rend="cbr-li">
-               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/950,2016,749,166" n="N001"/>ad 2dam classem translati.</cell></row>
+            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/959,1907,820,417" n="1" rows="5"><p style="curly-bracket" rend="cbr-li">
+               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/950,2016,749,166" n="N001"/>ad 2dam classem translati.</p></cell></row>
             <row n="1">
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/205,1987,754,70" n="0" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00120.tif/262,1968,529,114" n="N001"/>Jo. Wilh. Tempel.</cell></row>
@@ -3894,8 +3894,8 @@
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/432,1093,61,75" n="N001"/>1.</cell>
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/495,1023,706,151" n="1" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/488,1038,696,138" n="N001"/>Johann Bernhard Wölffing</cell>
-            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1096,1023,494,332" n="2" rows="3" role="curly-bracket-left-in" rend="cbr-li">
-               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1166,1157,347,115" n="N001"/>disceßere.</cell></row>
+            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1096,1023,494,332" n="2" rows="3"><p style="curly-bracket" rend="cbr-li">
+               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1166,1157,347,115" n="N001"/>disceßere.</p></cell></row>
             <row n="1">
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/386,1166,111,88" n="0" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/425,1173,70,68" n="N001"/>2.</cell>
@@ -3912,8 +3912,8 @@
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/432,1418,63,105" n="N001"/>1.</cell>
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/486,1378,718,135" n="1" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/491,1382,713,132" n="N001"/>Johan Balthasar Sieber.</cell>
-            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1192,1378,485,218" n="2" rows="2" role="curly-bracket-left-in" rend="cbr-li">
-               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1257,1449,407,94" n="N001"/>beate obierunt.</cell></row>
+            <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1192,1378,485,218" n="2" rows="2"><p style="curly-bracket" rend="cbr-li">
+               <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/1257,1449,407,94" n="N001"/>beate obierunt.</p></cell></row>
             <row n="1">
             <cell facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/389,1513,125,83" n="0" rend="0000">
                <lb facs="iiif:fpb%2FD-OHRsta%2F1gipq%2Fd_ohrsta_archivschrank_nr_27_matrikel_lyceum_ohrdruf_1686_1708_00130.tif/422,1526,90,75" n="N001"/>2.</cell>
